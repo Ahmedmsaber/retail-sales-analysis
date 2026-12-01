@@ -24,22 +24,47 @@ The analysis script (`analysis.py`) cleans the raw order data (parsing dates, re
 
 **Loss-making sub-categories.** Three sub-categories lose money overall: **Tables (−$17,725)**, Bookcases (−$3,473) and Supplies (−$1,189). Tables alone wipe out most of Furniture's profit. The most profitable sub-categories are Copiers ($55,618), Phones ($44,516) and Accessories ($41,937).
 
-![Sales and profit by category](images/sales_profit_by_category.png)
-![Profit by sub-category](images/profit_by_subcategory.png)
+**Sales and profit by category:**
+
+| Category | Sales | Profit |
+|---|---|---|
+| Technology | $836,154 | $145,455 |
+| Office Supplies | — | $122,491 |
+| Furniture | $742,000 | $18,451 |
+
+**Profit by sub-category (top and bottom):**
+
+| Sub-category | Profit |
+|---|---|
+| Copiers | $55,618 |
+| Phones | $44,516 |
+| Accessories | $41,937 |
+| Supplies | −$1,189 |
+| Bookcases | −$3,473 |
+| Tables | −$17,725 |
 
 **Regions & segments.** The West is the strongest region ($725,458 sales, $108,418 profit); the Central region has the weakest margin (7.9%). The Consumer segment drives half of all sales ($1,161,401), while Home Office customers have the best margin (14.0%).
 
 **Trend.** Sales grew from $484,247 (2014) to **$733,215 (2017)** — about +51% over four years — with a strong seasonal peak every November–December, visible in the monthly chart.
 
-![Monthly sales and profit trend](images/monthly_sales_profit_trend.png)
+- **2014:** $484,247 in sales
+- **2017:** $733,215 in sales — about +51% over the four years
 
 **Products.** The single best product is the Canon imageCLASS 2200 Advanced Copier: $61,600 in sales and $25,200 in profit. The worst is the Cubify CubeX 3D Printer (Double Head), which lost **−$8,880**. High sales do not guarantee profit: the Cisco TelePresence System EX90 sold $22,638 but lost −$1,811.
 
-![Top 10 products by sales](images/top_products_by_sales.png)
+**Top and bottom products:**
+
+| Product | Sales | Profit |
+|---|---|---|
+| Canon imageCLASS 2200 Advanced Copier | $61,600 | $25,200 |
+| Cisco TelePresence System EX90 | $22,638 | −$1,811 |
+| Cubify CubeX 3D Printer (Double Head) | — | −$8,880 |
 
 **Discounts are the biggest profit leak.** Order lines with no discount average **+$66.90** profit. Lines discounted by 30% or more are 13.9% of all lines and lost **−$135,376 in total** — nearly half of the company's entire profit. Overall, 18.7% of order lines lost money. Capping deep discounts on Furniture/Tables would be the fastest profit improvement available in this data.
 
-![Average profit by discount level](images/profit_by_discount.png)
+- **No discount:** +$66.90 average profit per order line
+- **Discount of 30% or more:** 13.9% of all order lines, −$135,376 in total profit
+- **All order lines:** 18.7% lost money
 
 ## Project structure
 
